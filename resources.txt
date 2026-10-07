@@ -1,3 +1,6 @@
+JD-GUI (Java Decompiler):
+https://java-decompiler.github.io/
+
 Windows OpenSSL:
 https://slproweb.com/products/Win32OpenSSL.html
 
