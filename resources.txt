@@ -1,3 +1,6 @@
+PyPI Lookup:
+https://pypilookup.luminousmen.com/
+
 JD-GUI (Java Decompiler):
 https://java-decompiler.github.io/
 
